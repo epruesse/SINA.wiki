@@ -20,10 +20,19 @@ SINA is available as a [Conda](https://conda.io/docs/index.html) package in the 
    conda config --add channels conda-forge
    conda config --add channels bioconda
    ```    
-3. Install SINA
+3. Install SINA into a conda environment
    ```
-   conda install sina
+   conda create -n sina sina
    ```
+
+4. Activate and use environment
+   ```
+   source activate sina
+   sina --help
+   ```
+
+   If you don't want to use environments, you need to set your `ARBHOME` environment variable to 
+   point to the location of ARB (`<miniconda>/lib/arb`).
 
 # From Source
 
